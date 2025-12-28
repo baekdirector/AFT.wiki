@@ -130,5 +130,63 @@ patterns = {
         'morphemes': morphemes
     }
 ```
+```
+# Unigram -> 1개의 토큰
+# Bigram -> 2개의 토큰
+# Trigram -> 3개의 토큰
+
+# N-gram 토큰화
+def get_ngrams(text, n=2):
+    """N-gram 토큰 생성"""
+    words = text.split()
+    ngrams = []
+    
+    for i in range(len(words) - n + 1):
+        ngram = ' '.join(words[i:i+n])
+        ngrams.append(ngram)
+    
+    return ngrams
+
+text = "딥러닝 모델을 학습시키기 위해 데이터를 전처리합니다"
+
+print("=== N-gram 토큰화 ===")
+for n in [1, 2, 3]:
+    ngrams = get_ngrams(text, n)
+    print(f"{n}-gram: {ngrams}")
+```
+
+```
+def normalize_text(text):
+    """텍스트 정규화"""
+    # 대소문자 통일 (영문)
+    text = text.lower()
+    
+    # 숫자 정규화
+    text = re.sub(r'\d+', 'NUM', text)
+    
+    # 반복 문자 축소
+    text = re.sub(r'(.)\1{2,}', r'\1\1', text)
+    
+    # 공백 정규화
+    text = re.sub(r'\s+', ' ', text)
+    
+    return text.strip()
+
+# 테스트
+texts = [
+    "Python3와 Python2는 다릅니다!!!!!!",
+    "와아아아아아 대박!!!!   너무    좋아요",
+    "가격은 15,000원 입니다. 2024년 1월 출시"
+]
+
+print("=== 정규화 결과 ===")
+for text in texts:
+    normalized = normalize_text(text)
+    print(f"원본: {text}")
+    print(f"정규화: {normalized}\n")
+
+```
+
+
 
 
