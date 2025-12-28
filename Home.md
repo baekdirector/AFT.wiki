@@ -27,9 +27,27 @@ ai advanced
   - 의미없는 조사, 접속사 
 
 - 실전 적용
-  - 1) 정제 -> 2) 토큰화 -> 3) 불용어 제
+  - 1) 정제 -> 2) 토큰화 -> 3) 정규화 -> 4) 불용어 제
 
+```
+# 정규표현식 기본 패턴
+text = "연락처: 010-1234-5678, 이메일: user@example.com, 날짜: 2024-01-15"
 
+# 전화번호 찾기
+phone_pattern = r'\d{3}-\d{4}-\d{4}'
+phones = re.findall(phone_pattern, text)
+print(f"전화번호: {phones}")
+
+# 이메일 찾기
+email_pattern = r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}'
+emails = re.findall(email_pattern, text)
+print(f"이메일: {emails}")
+
+# 날짜 찾기
+date_pattern = r'\d{4}-\d{2}-\d{2}'
+dates = re.findall(date_pattern, text)
+print(f"날짜: {dates}")
+```
 
 
 
