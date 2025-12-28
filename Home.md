@@ -230,3 +230,20 @@ def normalize_korean_chars(text):
 ✓ 뉴스 전처리 파이프라인 구축
 
 
+
+***
+
+## BOW (Bag of Words)
+
+
+
+
+## BOW (Bag of Words)
+
+
+
+
+
+
+
+
