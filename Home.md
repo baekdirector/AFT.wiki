@@ -299,6 +299,41 @@ def normalize_korean_chars(text):
 ✓ 문서 유사도 계산  
 ✓ 텍스트 특징 추출
 
+***
+- pickle : python 객체를 직렬화해 파일로 저장, 불러오기 기
+- staticmethod : 클래스 상태와 무관하게 독립 실행되는 메서
+
+***
+### 구현한 주요 기능
+
+| 모듈 | 기능 | 주요 메서드 |
+|------|------|------------|
+| TextPreprocessor | 텍스트 전처리 | clean_text(), tokenize(), normalize() |
+| FeatureExtractor | 특징 추출 | extract_bow(), extract_tfidf(), extract_statistics() |
+| TextAnalyzer | 통합 분석 | train(), analyze(), save_model() |
+| FileProcessor | 파일 입출력 | read_text_file(), process_directory() |
+| ReportGenerator | 리포트 생성 | generate_text_report(), generate_visualization() |
+
+### 분석 기능
+
+| 기능 | 설명 |
+|------|------|
+| 전처리 | HTML/URL 제거, 정규화, 토큰화, 불용어 제거 |
+| 통계 분석 | 단어 수, 문장 수, 평균 길이 등 |
+| 감정 분석 | 긍정/부정/중립 분류 |
+| 카테고리 분류 | AI/ML, 개발, 데이터, 비즈니스 |
+| 키워드 추출 | 빈도 기반 상위 키워드 |
+| N-gram 분석 | 연속 단어 패턴 추출 |
+
+### 실습 완료 체크리스트
+
+✓ 텍스트 전처리 파이프라인 구축  
+✓ 특징 추출 모듈 구현  
+✓ 통합 분석 엔진 개발  
+✓ 파일 기반 배치 처리  
+✓ 분석 리포트 자동 생성  
+✓ 결과 시각화  
+✓ 모델 저장 및 로드
 
 
 
