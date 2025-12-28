@@ -6,3 +6,7 @@ ai advanced
 
 - N-gram
   - 연속된 n개의 단어 묶음 -> 문맥 반영
+  - `text = "딥러닝 모델을 학습시키기 위해 데이터를 전처리합니다."
+     words = text.split()
+     bigrams = [" ".join(words[i:i+2]) for i in range(words)-1)]
+     print(bigrams[:3]) `
