@@ -23,4 +23,14 @@ ai advanced
        text = re.sub(r'\d+', 'NUM', text)
        text = re.sub(r'(.)\1{2,}, r'\1\1', text)
      ```
+- 불용어(stopword)처리
+  - 의미없는 조사, 접속사 
+
+- 실전 적용
+  - 1) 정제 -> 2) 토큰화 -> 3) 불용어 제
+
+
+
+
+
 
