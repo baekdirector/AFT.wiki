@@ -135,7 +135,7 @@
     - 다음 단어를 예측하여 문장을 작
 
 ***
-#BERT & GPT
+# BERT & GPT
   - 특정 Task가 아닌, 언어의 패턴 자체를 학습하고자 함
     - 약간의 추가 학습만 거쳐도 다일 Task 모델처럼 뛰어난 성능을 보임
   - Foundation Model (pretrain + find tuning)
