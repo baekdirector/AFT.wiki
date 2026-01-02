@@ -454,10 +454,24 @@
   - Groq, Cerbras
 - OpenRouter
 
+***
 
+#출력파라미터
+- temperature (0 ~ 2) : 출력의 다양성 조절
+  - 확률 분포를 보정해주는 역할
+  - temperature = 1:확률분포 그대로 반영
+  - 높은 temperature: 평탄한 무작위 분포를 만들어 주는 방식으로 출력을 
+  - 낮은 temperature: 출력이 예측 가능한 비슷한 출력을 
 
-
-
+***
+#LangChain
+  - LLM 어플리케이션 개발 프레임워크
+  - 다양한 도구와 추상화(Abstraction) 지원
+    - ML이나 AI에 대한 배경지식이 적어도, LLM기반의 어플리케이션 구성 가
+  - Open,Closed 모델 모두 사요가능
+  - 자세한 공식 문서등이 많음
+  - 각 라이브러리를 불러오면 실행 가
+    - langchain-openai, langchain-anthropic, langchain-google-gemini
 
 
 
