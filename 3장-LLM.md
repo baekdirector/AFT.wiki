@@ -394,7 +394,61 @@
     - 많은 데이터를 학습함
 
 ***
- 
+##LLM성능향상 활용방안
+- 성능지표 중 MEDian -> 첫번째 출력을 생성하는데 걸리는 시간
+- Thinking을 하는 것
+  - 언어모델 = 패턴
+    - 패턴 강화 학습으로 긴 시간동안 생각하고 어려운 문제의 해답 탐색 가
+- Thinking 방식을 on/off 할수 처리
+  - QWEN 3 모델(/no_think) -> 생각없이 바로 답을 하는 방
+
+- OpenAI-o1의 출력을 6개 패턴으로 분류
+  - Systematic Analysis : 전체적 구조 파악
+  - Method Reuse : 알려진 문제 해결법 적용
+  - Divide and conquer : 하위 문제 분할
+  - **Self-Refinement : 자체 평가와 수정**  -> 가장 강조
+    - LLM은 자체 평가를 통해 오류를 검출하고 수정
+    - Thinking의 모든 과정은 텍스트로 표출
+  - Context Identification : 추가 문맥 활용
+  - Emphazising Constraints : 제약조건 강조
+
+##LLM 모델에 Vision 능력을 결합하는 방향
+- GTP, Gemini, Qwen-VL, Gemma 시리즈
+- 이미지 생성 -> 이미지 처리 인코더 결함 -> 인코도와 LLM 연결
+##LLM 사이에 Vision 모델을 넣는 방식
+- Llama 3.2
+- 멀티모달 데이터를 통해 텍스트로 말하기 가능
+##멀티모달 -> 멀티모달
+- GPT-4o 의 이미지/음성 생성 기능
+- Qwen-VLo의 Thinker-Talker 구조
+##sLLM & Domain-Specific LLMs
+- sLM = sLLM
+- 파라미터 크기의 차이
+- 가지치기(Pruning) 을 이용한 모델 경랑화
+  - 가로로자르기 (레이어를 나눔)
+  - 세로로자르기 (차원을 나눔)
+    -** nvidea (네모트론)**
+- 증류(Distillation) : 큰 모델의 출력으로 작은 모델 학습
+  - 머신러닝의 증류방식
+    - 아웃풋 학습 + 큰 모델 출력 결과 : 작은 모델이 큰 모델의 사고 방식 이해
+  - LLM증류방식
+    - 큰모델 데이터 -> 작은 모델 파인튜닝
+    - **Gemma 3 236M 1B 4B**
+  - Qwen 3 : 긴 추룬의 cold start + RL + Distillation : DeepSeek 스타
+#LLM 어플리케이션의 성능 보완 요소
+  - 프롬프트 엔지니어링 
+  - 파인 튜닝
+  - RAG
+  - Agent
+
+***
+
+
+
+
+
+
+
 
 
 
