@@ -442,8 +442,17 @@
   - Agent
 
 ***
-
-
+##상용 LLM API 활용
+- OpenAI, Anthropic, Google등
+- 자체 API를 통한 호출
+- Amazon/Azue Cloud를 통한 호
+##오픈모델 사용 (Gemma, Llama, Mistal, HyperCLOVA, Aidex)
+- Transformers 바로 호출
+- 라이브러리 활용
+  - Ollama, vLLM
+- 클라우드 API 활용
+  - Groq, Cerbras
+- OpenRouter
 
 
 
