@@ -385,6 +385,7 @@
       - 온디바이스 환경에서 GPU 소모 최소화
       - 경량화 효율적 실행 목
     - Hugging face등에 이미 AQLM ~ Higgs까지 다양한 양자화 방식이 출력
+
 **LoRA**
   - LoRA(로라)는 'Low-Rank Adaptation'의 약자
     - 거대 AI 모델(LLM, 이미지 생성 모델 등)을 효율적으로 특정 작업에 맞게 미세 조정(파인튜닝)
