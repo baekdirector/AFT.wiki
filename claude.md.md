@@ -31,6 +31,9 @@
   바다타임은 fallback으로 유지.
 - 아직 없는 것(=핵심 작업): `Watch/Subscriber/Snapshot/Notification` 모델, Web Push/텔레그램,
   분리된 스케줄러, 상태변화 감지.
+- 알려진 이슈: 60척 라이브 조회가 gunicorn 기본 30s timeout에 잘림(≈20척). 임시완화=Procfile
+  타임아웃↑ + `STATUS_MAX_WORKERS`↑, 근본해결=스냅샷 DB 읽기(Phase B+D). 상세는 HANDOFF_PROMPT.md A0.
+
 
 ## 명령어
 - 테스트: `pytest`
